@@ -2,7 +2,7 @@
 
 **A practical Zero Trust architecture for authenticated AI agent-to-agent communication, security oversight, and threat detection.**
 
-**Milestone:** December 29, 2026 — first successful end-to-end A2A invocation with correlated Foundry tracing.  
+**Milestone:** December 20, 2026 — first successful end-to-end A2A invocation with correlated Foundry tracing.  
 **Status:** Working proof of concept; Sentinel detection and containment validation in progress.  
 **Author:** Alwin Gomez | Cloud and Cybersecurity Engineering
 
