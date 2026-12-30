@@ -4,7 +4,7 @@
 
 **Milestone:** December 29, 2026 — first successful end-to-end A2A invocation with correlated Foundry tracing.  
 **Status:** Working proof of concept; Sentinel detection and containment validation in progress.  
-**Author:** Alwin Gomez | Cloud and Cybersecurity Engineering
+
 
 ## 1. Project overview
 
